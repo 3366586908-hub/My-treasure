@@ -41,6 +41,7 @@ selected_sensors = st.sidebar.multiselect(
 
 # Filter the dataframe based on selection
 filtered_df = df[df['Sensor_ID'].isin(selected_sensors)]
+filtered_df = filtered_df.sort_values(by='Timestamp')
 
 # Main Title
 st.title("🌡️ Temperature Sensor Dashboard")
